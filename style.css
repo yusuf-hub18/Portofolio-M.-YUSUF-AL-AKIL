@@ -59,7 +59,7 @@ body {
     left: -150px;
     width: 300px;
     height: 300px;
-    background: radial-gradient(circle, rgba(255,195,0,0.8) 0%, rgba(255,195,0,0) 70%);
+    background: radial-gradient(circle, rgba(255, 215, 84, 0.8) 0%, rgba(255,195,0,0) 70%);
     border-radius: 50%;
     z-index: -1;
     animation: pulse 10s infinite ease-in-out;
@@ -79,7 +79,7 @@ body {
     transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 .navbar.scrolled {
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: rgba(203, 183, 132, 0.9);
     box-shadow: 0 2px 10px rgba(152, 61, 61, 0.1);
 }
 .navbar .container {
@@ -507,14 +507,14 @@ body {
 /* --- Judul Section --- */
 .pendidikan-summer-section h2 {
     font-size: 38px;
-    color: var(--summer-text);
+    color: #030f2 var(--summer-text);
     font-weight: 700;
     margin-bottom: 10px;
 }
 
 .pendidikan-summer-section .subjudul {
     font-size: 18px;
-    color: #757575;
+    color: #030f24;
     margin-bottom: 60px;
 }
 
@@ -1157,4 +1157,47 @@ body {
     .timeline::after { left: 31px; }
     .timeline-item, .timeline-item:nth-child(even) { width: 100%; padding-left: 70px; padding-right: 25px; left: 0; }
     .timeline-dot, .timeline-item:nth-child(even) .timeline-dot { left: 21px; }
+}
+
+
+
+/* ========================================================
+   CSS UNTUK BAGIAN FOOTER
+   ======================================================== */
+
+.site-footer {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1c3d5a; /* Warna biru dongker */
+    color: #a9bacc; /* Warna teks abu-abu kebiruan */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.site-footer .container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* --- Ikon Sosial Media di Footer --- */
+.footer-social {
+    margin-bottom: 20px;
+}
+
+.footer-social a {
+    color: #a9bacc;
+    font-size: 24px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #ffffff; /* Warna menjadi putih saat disentuh */
+    transform: translateY(-3px);
+}
+
+/* --- Teks Hak Cipta --- */
+.copyright-text {
+    font-size: 14px;
+    margin: 0;
 }
